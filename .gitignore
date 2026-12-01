@@ -1,0 +1,12 @@
+# Build output
+**/Debug/
+**/Release/
+
+# IDE indexer cache
+**/.settings/language.settings.xml
+
+# CubeIDE workspace
+.metadata/
+
+# macOS
+.DS_Store
